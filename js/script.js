@@ -44,23 +44,6 @@ const tracks = [
     { title: "Natune - Come to me", src: "audio/Natune - Come to me.mp3" },
     { title: "Steven Liquid - Golden Summer", src: "audio/Steven Liquid - Golden Summer.mp3" },
     { title: "R.I.B. - The sky", src: "audio/R.I.B. - The sky.mp3" },
-    { title: "Rayan Myers - With you", src: "audio/Rayan Myers - With you.mp3" },
-    { title: "Aurosonic & Sarah Lunn & Яна Чернышева - This imaginary love", src: "audio/Aurosonic & Sarah Lunn & Яна Чернышева - This imaginary love.mp3" },
-    { title: "Rayan Myers - Travel in the sky", src: "audio/Rayan Myers - Travel in the sky.mp3" },
-    { title: "Super8 & Tab - Free love", src: "audio/Super8 & Tab - Free love.mp3" },
-    { title: "Rayan Myers - Skyline", src: "audio/Rayan Myers - Skyline.mp3" },
-    { title: "Rayan Myers - Waiting for you", src: "audio/Rayan Myers - Waiting for you.mp3" },
-    { title: "Rayan Myers - Shamed", src: "audio/Rayan Myers - Shamed.mp3" },
-    { title: "Rayan Myers - For you", src: "audio/Rayan Myers - For you.mp3" },
-    { title: "Ryan Farish - Time between", src: "audio/Ryan Farish - Time between.mp3" },
-    { title: "Rayan Myers - Warm heart", src: "audio/Rayan Myers - Warm heart.mp3" },
-    { title: "Rayan Myers - Ain`t no stopping us now", src: "audio/Rayan Myers - Ain`t no stopping us now.mp3" },
-    { title: "Rayan Myers - Disengagement", src: "audio/Rayan Myers - Disengagement.mp3" },
-    { title: "Angelo-K & Rayan Myers - Whatever you need", src: "audio/Angelo-K & Rayan Myers - Whatever you need.mp3" },
-    { title: "Schiller - Tired", src: "audio/Schiller - Tired.mp3" },
-    { title: "Rayan Myers - Fire & ice", src: "audio/Rayan Myers - Fire & ice.mp3" },
-    { title: "Rayan Myers - Belive in yourself", src: "audio/Rayan Myers - Belive in yourself.mp3" },
-    { title: "Rayan Myers - Cry soul", src: "audio/Rayan Myers - Cry soul.mp3" },
 ];
 
 // 2. Логика плеера
