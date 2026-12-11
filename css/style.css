@@ -88,8 +88,10 @@ body {
 
 audio {
     width: 100%;
+    height: 44px;
+    color-scheme: dark;
     margin-bottom: 15px;
-    background-color: #342f7b;
+    border-radius: 8px;
 }
 
 .track-list {
