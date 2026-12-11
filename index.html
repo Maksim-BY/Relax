@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Музыка Relax"/>
+    <meta property="og:description" content="Плейлист спокойной музыки для отдыха и сна"/>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Музыка "Relax"</title>
+</head>
+
+<body>
+
+    <section class="play">
+        <span class="play__title">Relax</span>
+
+        <div class="player-container">
+            <button id="shuffle-btn" class="play__btn" title="Перемешать">Перемешать</button>
+            <div class="equalizer" id="equalizer"></div>
+            <!-- Кнопки переключения плейлистов -->
+            <div class="playlists" id="playlist-buttons"></div>
+            <audio id="audio-player" controls></audio>
+            <ul class="track-list" id="track-list"></ul>
+        </div>
+    </section>
+
+    <section class="check">
+        <span class="check__title">Поддержать проект</span>
+        <span class="check__desc">[ Карта Беларусбанк ]</span>
+        <span class="check__nomber">9112 3801 2000 5691</span>
+    </section>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
