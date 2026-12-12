@@ -65,8 +65,8 @@ body {
 
 #shuffle-btn.active {
     color: #ffffff;
+    border: none;
     font-weight: bold;
-    opacity: 1;
     background: linear-gradient(45deg, #7f69cd, #00937e);
 }
 
