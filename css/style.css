@@ -53,21 +53,21 @@ body {
     position: absolute;
     top: 4px;
     left: 4px;
-    color: var(--dark);
+    color: #b3b3b3;
     padding: 4px 8px;
-    border: none;
+    border: 1px solid #46355d;
     border-radius: 6px;
     font-size: 12px;
     font-weight: bold;
     cursor: pointer;
-    background: #46415f;
+    background: transparent;
 }
 
 #shuffle-btn.active {
-    background: #a8ad92;
     color: #000;
     font-weight: bold;
     opacity: 1;
+    background: linear-gradient(45deg, #443677, #102c49);
 }
 
 .playlists button {
