@@ -64,10 +64,10 @@ body {
 }
 
 #shuffle-btn.active {
-    color: #b3b3b3;
+    color: #ffffff;
     font-weight: bold;
     opacity: 1;
-    background: linear-gradient(45deg, #443677, #102c49);
+    background: linear-gradient(45deg, #7f69cd, #00937e);
 }
 
 .playlists button {
