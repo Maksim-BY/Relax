@@ -156,3 +156,10 @@ audio {
     background-color: #b2d43b;
     /* Плавное сглаживание скачков */
 }
+
+
+@media (max-width: 400px) {
+    .equalizer {
+        gap: 1px;
+    }
+}
